@@ -1,0 +1,8 @@
+{
+  "default": {"availability": 0.995, "latency_ms": 10000, "ttft_ms": 2000, "latency_target": 0.95},
+  "routes": {
+    "chat": {"availability": 0.999, "latency_ms": 5000, "ttft_ms": 1000, "latency_target": 0.95},
+    "summarize": {"latency_ms": 20000, "ttft_ms": 6000},
+    "report": {"latency_ms": 30000, "ttft_ms": 3000, "latency_target": 0.9}
+  }
+}
