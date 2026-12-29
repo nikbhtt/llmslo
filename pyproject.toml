@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "llmslo"
+version = "0.1.0"
+description = "Latency percentiles, SLO error budgets, burn-rate alerts and slow prompt shapes from LLM gateway logs"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "Nikhil Bhatt"}]
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=7"]
+
+[project.scripts]
+llmslo = "llmslo.cli:main"
+
+[tool.setuptools]
+packages = ["llmslo"]
